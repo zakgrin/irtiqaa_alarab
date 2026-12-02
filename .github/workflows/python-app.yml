@@ -34,7 +34,7 @@ jobs:
 
     - name: Build HTML
       run: |
-        myst
+        myst build html
 
     - name: Run ghp-import
       run: |
