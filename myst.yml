@@ -13,6 +13,6 @@ site:
   options:
     numbered_references: true
     style: static/custom.css
-    logo_text: "إرشاد أولى النهى والأحلام في إرتقاء البشرية بالإسلام"
+    logo_text: "إرشاد أولى النهى والأحلام في إرتقاء البشر بالإسلام"
   parts:
     primary_sidebar_footer: ""
