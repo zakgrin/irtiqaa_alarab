@@ -215,3 +215,48 @@ blockquote.tafsir {
   background-color: #3a7fe7;
   text-decoration: none;
 }
+
+/* Hide the "Search" text and the CTRL+K / ⌘K shortcut box */
+.myst-search-text-placeholder,
+.myst-search-shortcut {
+  display: none !important;
+}
+
+/* Override the desktop width (sm:w-64) so it stays a compact square icon */
+button.myst-search-bar {
+  width: 2.5rem !important; /* Matches the h-10 (40px) icon size */
+  min-width: unset !important;
+}
+
+/* Add a "بحث" tooltip on hover */
+button.myst-search-bar {
+  position: relative;
+}
+
+button.myst-search-bar:hover::after {
+  content: "بحث";
+  position: absolute;
+  top: 115%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1f2937;
+  color: #ffffff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  z-index: 50;
+}
+
+
+/* Hide the English placeholder text */
+[role="dialog"] input::placeholder {
+  color: transparent !important;
+}
+
+/* Display "بحث" when the input is empty (requires input wrapper to have position: relative) */
+[role="dialog"] input:placeholder-shown {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='50' height='24'><text x='20' y='17' font-family='sans-serif' font-size='14' fill='%239ca3af' text-anchor='end'>بحث</text></svg>");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+}
